@@ -1,0 +1,122 @@
+# Compile of fifo.v was successful.
+# Compile of fifo_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of fifo.v was successful.
+# Compile of fifo_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.fifo_tb
+# vsim -gui work.fifo_tb 
+# Start time: 09:47:16 on Aug 12,2026
+# Loading work.fifo_tb
+# Loading work.fifo
+add wave -position insertpoint sim:/fifo_tb/uut/*
+run -all
+# ---------- FIFO TEST START ----------
+# TEST 1: After reset -> empty = 1 (expect 1), full = 0 (expect 0)
+# 
+# TEST 2: Writing 5 values into FIFO
+#   wrote data =  10
+#   wrote data =  20
+#   wrote data =  30
+#   wrote data =  40
+#   wrote data =  50
+# 
+# TEST 3: Reading back values (should come out in same order - FIFO)
+#   read data =  10 (expected          10)
+#   read data =  20 (expected          20)
+#   read data =  30 (expected          30)
+#   read data =  40 (expected          40)
+#   read data =  50 (expected          50)
+#   empty flag = 1 (expect 1)
+# 
+# TEST 4: Filling FIFO with 16 values to check FULL condition
+#   full flag = 1 (expect 1)
+#   tried extra write while full (0xFF should be ignored)
+# 
+# TEST 5: Reading all 16 values to check EMPTY condition
+#   read data =   0 (expected           0)
+#   read data =   1 (expected           1)
+#   read data =   2 (expected           2)
+#   read data =   3 (expected           3)
+#   read data =   4 (expected           4)
+#   read data =   5 (expected           5)
+#   read data =   6 (expected           6)
+#   read data =   7 (expected           7)
+#   read data =   8 (expected           8)
+#   read data =   9 (expected           9)
+#   read data =  10 (expected          10)
+#   read data =  11 (expected          11)
+#   read data =  12 (expected          12)
+#   read data =  13 (expected          13)
+#   read data =  14 (expected          14)
+#   read data =  15 (expected          15)
+#   empty flag = 1 (expect 1)
+# 
+# ---------- FIFO TEST DONE ----------
+# ** Note: $finish    : D:/Modelsim/VLSI Project/TESTBENCH/fifo_tb.v(109)
+#    Time: 510 ns  Iteration: 0  Instance: /fifo_tb
+# 1
+# Break in Module fifo_tb at D:/Modelsim/VLSI Project/TESTBENCH/fifo_tb.v line 109
+# WARNING: No extended dataflow license exists
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+vsim -c work.fifo_tb
+# End time: 09:51:52 on Aug 12,2026, Elapsed time: 0:04:36
+# Errors: 0, Warnings: 7
+# vsim -c work.fifo_tb 
+# Start time: 09:51:52 on Aug 12,2026
+# Loading work.fifo_tb
+# Loading work.fifo
+run -all
+# ---------- FIFO TEST START ----------
+# TEST 1: After reset -> empty = 1 (expect 1), full = 0 (expect 0)
+# 
+# TEST 2: Writing 5 values into FIFO
+#   wrote data =  10
+#   wrote data =  20
+#   wrote data =  30
+#   wrote data =  40
+#   wrote data =  50
+# 
+# TEST 3: Reading back values (should come out in same order - FIFO)
+#   read data =  10 (expected          10)
+#   read data =  20 (expected          20)
+#   read data =  30 (expected          30)
+#   read data =  40 (expected          40)
+#   read data =  50 (expected          50)
+#   empty flag = 1 (expect 1)
+# 
+# TEST 4: Filling FIFO with 16 values to check FULL condition
+#   full flag = 1 (expect 1)
+#   tried extra write while full (0xFF should be ignored)
+# 
+# TEST 5: Reading all 16 values to check EMPTY condition
+#   read data =   0 (expected           0)
+#   read data =   1 (expected           1)
+#   read data =   2 (expected           2)
+#   read data =   3 (expected           3)
+#   read data =   4 (expected           4)
+#   read data =   5 (expected           5)
+#   read data =   6 (expected           6)
+#   read data =   7 (expected           7)
+#   read data =   8 (expected           8)
+#   read data =   9 (expected           9)
+#   read data =  10 (expected          10)
+#   read data =  11 (expected          11)
+#   read data =  12 (expected          12)
+#   read data =  13 (expected          13)
+#   read data =  14 (expected          14)
+#   read data =  15 (expected          15)
+#   empty flag = 1 (expect 1)
+# 
+# ---------- FIFO TEST DONE ----------
+# ** Note: $finish    : D:/Modelsim/VLSI Project/TESTBENCH/fifo_tb.v(109)
+#    Time: 510 ns  Iteration: 0  Instance: /fifo_tb
+# 1
+# Break in Module fifo_tb at D:/Modelsim/VLSI Project/TESTBENCH/fifo_tb.v line 109
+add wave -position insertpoint sim:/fifo_tb/uut/*
+run -all
+# Break key hit
+# Simulation stop requested.
+# End time: 09:56:02 on Aug 12,2026, Elapsed time: 0:04:10
+# Errors: 0, Warnings: 2
